@@ -35,7 +35,19 @@ Procuro aplicar esses conhecimentos nos meus projetos e entender as decisões po
 - **SENAI-SP — Implantação de Serviços em Nuvem: AWS Cloud Practitioner Foundational (2025).**
 - **AWS Academy Graduate — AWS Academy Cloud Foundations (2025).** Credencial de conclusão do curso emitida pela AWS via Credly.
 
-## Meus projetos
+## Projetos de backend
+
+Alguns projetos que desenvolvi para praticar APIs REST, integração com serviços externos, modelagem e persistência de dados.
+
+| Projeto | O que desenvolvi |
+| --- | --- |
+| [Serviço de cursos EAD](https://github.com/lualgoritmodev/ead-courses-service) | API Java e Spring Boot para cursos, módulos, aulas e inscrições. |
+| [Cadastro de clientes](https://github.com/lualgoritmodev/customer-registration-service/tree/create-documentation-swagger) | API Kotlin para cadastro de clientes, com integração ViaCEP e testes de controlador. |
+| [Integração Rick and Morty](https://github.com/lualgoritmodev/rick-and-morty-integration-api) | Consumo de API externa com OpenFeign, paginação e persistência em PostgreSQL. |
+| [Catálogo de livros](https://github.com/lualgoritmodev/library-catalog-api) | API Kotlin para livros, autores e categorias. |
+| [Países e estados](https://github.com/lualgoritmodev/countries-states-api) | API Kotlin com cadastro e consulta de países e estados. |
+
+## Outros projetos
 
 | Projeto | Sobre |
 | --- | --- |
