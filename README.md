@@ -14,6 +14,12 @@ Gosto de entender como as aplicações funcionam, organizar o código e colocar 
 
 Java e Kotlin fazem parte do meu trabalho e dos meus estudos. Também estudo Spring Boot, APIs REST, SQL, Docker e serviços em nuvem com AWS.
 
+Tenho estudado mensageria e segurança de APIs, com Spring Security, autenticação com tokens e autorização de usuários. Também estudo DDD (Domain-Driven Design) e arquitetura hexagonal para organizar melhor as aplicações e separar as regras de negócio dos detalhes de infraestrutura.
+
+**Segurança:** Spring Security · Autenticação com tokens · Autorização  
+**Comunicação:** Mensageria  
+**Arquitetura:** DDD · Arquitetura hexagonal
+
 ## Formação em AWS
 
 ![Formação em fundamentos AWS](https://img.shields.io/badge/AWS-Fundamentos_de_nuvem-232F3E?style=for-the-badge)
