@@ -5,6 +5,11 @@
 Trabalho na **Zup Innovation desde março de 2022** e atualmente sou desenvolvedor backend júnior. Estudo e trabalho com Java e Kotlin e sigo aprofundando meus conhecimentos em desenvolvimento backend.
 
 Sou pessoa com deficiência visual (PcD). Neste perfil, compartilho meus projetos pessoais, meus estudos e o que venho aprendendo na área.
+## Formação acadêmica
+
+- **Tecnólogo em Sistemas para Internet (Desenvolvimento Web)** · Fatec Jaú · 2018 a 2021
+- **Técnico em Desenvolvimento de Sistemas** · ETEC Jaú · fevereiro de 2019 a dezembro de 2020
+
 
 ## Tecnologias e estudos
 
