@@ -11,6 +11,12 @@ Sou pessoa com deficiência visual (PcD). Neste perfil, compartilho meus projeto
 - [E-commerce em Java](https://github.com/lualgoritmodev/create-e-commerce-project) · Estou modelando clientes, produtos, pedidos e pagamentos em um projeto com Java e Spring Boot.
 - [Cadastro de clientes em Kotlin](https://github.com/lualgoritmodev/cadastre-client-project) · Desenvolvo uma API REST para cadastrar clientes e endereços, com código Kotlin e testes de controlador no repositório.
 
+- [Gestão de vagas](https://github.com/lualgoritmodev/job-management-system) · Projeto de estudo sobre gestão de vagas e autenticação de usuários.
+
+## Projeto da minha conta anterior
+
+- [Integração Rick and Morty](https://github.com/lualgoritmodev/rick-and-morty-integration-api) · API Kotlin que consulta um serviço externo com OpenFeign e persiste dados em PostgreSQL. Desenvolvi este projeto na conta `lualgoritmo`, e o README do repositório documenta a migração.
+
 ## Formação acadêmica
 
 - **Tecnólogo em Sistemas para Internet (Desenvolvimento Web)** · Fatec Jaú · 2018 a 2021
