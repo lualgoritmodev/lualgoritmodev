@@ -8,7 +8,7 @@ Sou pessoa com deficiência visual (PcD). Neste perfil, compartilho meus projeto
 
 ## Projetos em destaque
 
-- [E-commerce em Java](https://github.com/lualgoritmodev/create-e-commerce-project) · Estou modelando clientes, produtos, pedidos e pagamentos em um projeto com Java e Spring Boot.
+- [E-commerce em Java](https://github.com/lualgoritmodev/create-e-commerce-project) · Estou desenvolvendo um e-commerce com Spring Boot. Na [branch reativa](https://github.com/lualgoritmodev/create-e-commerce-project/tree/feature/webflux-r2dbc), apliquei arquitetura hexagonal ao catálogo, com value objects, portas e adaptadores. A API usa WebFlux, e a persistência usa PostgreSQL com R2DBC.
 - [Cadastro de clientes em Kotlin](https://github.com/lualgoritmodev/cadastre-client-project) · Desenvolvo uma API REST para cadastrar clientes e endereços, com código Kotlin e testes de controlador no repositório.
 
 - [Gestão de vagas](https://github.com/lualgoritmodev/job-management-system) · Projeto de estudo sobre gestão de vagas e autenticação de usuários.
